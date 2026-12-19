@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MayankChaba/filingkit",
+  "title": "FilingKit — SEC EDGAR, Form 4 Insider & XBRL MCP",
+  "description": "Remote SEC EDGAR MCP: Form 4 XML insider trades, US-GAAP XBRL financials, 8-K & 13D/13G search.",
+  "websiteUrl": "https://filingkit.pages.dev",
+  "repository": {
+    "url": "https://github.com/MayankChaba/filingkit-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filingkit.pages.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (get a free 250 req/mo key at https://filingkit.pages.dev)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
